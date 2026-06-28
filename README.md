@@ -1,16 +1,28 @@
-## Hi there 👋
+### Hi, I'm Akshat Dixit 👋
 
-<!--
-**AkshatDweb/AkshatDweb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **data analyst in training** with a background in **customer support and sales**.
 
-Here are some ideas to get you started:
+Years of working directly with customers taught me what businesses actually need — what makes people churn, what closes a deal, what a frustrated ticket really means. Now I'm learning to back that instinct with evidence: SQL queries, Python notebooks, and clear visualizations that answer real questions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of what you'll find here is me **learning in the open**. Feedback is always welcome.
+
+---
+
+#### 🔧 Tools I work with
+`SQL` · `Python (pandas)` · `Excel` · `Power BI`
+
+#### 📊 What I'm drawn to
+Customer behavior · churn · sales performance · the story behind the numbers
+
+#### 🌱 Currently learning
+Advanced SQL & data visualization
+
+---
+
+#### 📫 Get in touch
+- 📧 Email: [udixit327@gmail.com](mailto:udixit327@gmail.com)
+- 💼 LinkedIn: [Akshat Dixit](https://www.linkedin.com/in/akshat-dixit-61b039232)
+
+---
+
+<sub>Turning years of customer-facing experience into data-driven insight, one project at a time.</sub>
